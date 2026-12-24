@@ -1,0 +1,7 @@
+{
+    "extends": "@udx-node/configuration-files/tsconfig",
+    "compilerOptions": {
+    },
+    "include": ["src/**/*.ts"],
+    "exclude": ["node_modules"]
+}
